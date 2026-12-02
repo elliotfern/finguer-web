@@ -34,7 +34,7 @@
         "@swc/core": "^1.16.18",
         "@types/eslint__js": "^9.14.0",
         "@types/flatpickr": "^3.1.4",
-        "@types/node": "^26.6.5",
+        "@types/node": "^26.6.11",
         "@typescript/native": "npm:typescript@7.1.0-dev.20261118.1",
         "css-loader": "^7.1.4",
         "eslint": "^10.15.0",
