@@ -37,7 +37,7 @@
         "@types/node": "^26.6.5",
         "@typescript/native": "npm:typescript@7.1.0-dev.20261118.1",
         "css-loader": "^7.1.4",
-        "eslint": "^10.15.0",
+        "eslint": "^10.16.0",
         "globals": "^17.9.0",
         "husky": "^9.1.7",
         "lint-staged": "^17.5.0",
