@@ -60,8 +60,8 @@ $v = file_exists($bundlePath) ? filemtime($bundlePath) : time();
     window.APP_DOMAIN_WEB = <?php echo json_encode(
         $_ENV['DOMAIN_WEB'] ?? '',
     ); ?>;
-    window.APP_REDSYS_URL = <?php echo json_encode(
-        $_ENV['URLREDSYS'] ?? '',
+    window.REDSYS_MERCHANT_URL = <?php echo json_encode(
+        $_ENV['REDSYS_MERCHANT_URL'] ?? '',
     ); ?>;
 </script>
 

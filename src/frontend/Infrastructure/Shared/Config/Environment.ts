@@ -4,7 +4,7 @@ declare global {
         APP_API_BASE?: string;
         API_URL_SYMFONY?: string;
         APP_DOMAIN_WEB?: string;
-        APP_REDSYS_URL?: string;
+        REDSYS_MERCHANT_URL?: string;
     }
 }
 
@@ -29,4 +29,9 @@ export const API_URL_SYMFONY = requireEnvVar(
 
 export const WEB_BASE = requireEnvVar('APP_DOMAIN_WEB', window.APP_DOMAIN_WEB);
 
-export const redsysUrl = requireEnvVar('APP_REDSYS_URL', window.APP_REDSYS_URL);
+export const redsysUrl = requireEnvVar(
+    'APP_REDSYS_URL',
+    window.REDSYS_MERCHANT_URL
+);
+{
+}
