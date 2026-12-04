@@ -1,16 +1,20 @@
 import { expect, test, type Page } from '@playwright/test';
 
-async function aceptarCookiesSiAparece(page: Page) {
-    const botonCookies = page.getByRole('button', { name: 'Aceptar cookies' });
+async function aceptarCookiesSiAparece(page: Page): Promise<void> {
+    const botonCookies = page.getByRole('button', {
+        name: 'Aceptar cookies',
+    });
+
     if (await botonCookies.isVisible().catch(() => false)) {
         await botonCookies.click();
     }
 }
 
-async function seleccionarRangoFechasValido(page: Page, offset = 0) {
-    await page
-        .getByRole('textbox', { name: 'Clique aquí para abrir el calendario' })
-        .click();
+async function seleccionarRangoFechasValido(
+    page: Page,
+    offset = 0
+): Promise<void> {
+    await page.locator('#fecha_reserva + input').click();
 
     const calendario = page.locator('.flatpickr-calendar.open');
     await expect(calendario).toBeVisible();
@@ -20,6 +24,7 @@ async function seleccionarRangoFechasValido(page: Page, offset = 0) {
     );
 
     const total = await diasValidos.count();
+
     if (total < offset + 2) {
         throw new Error(
             'No hay suficientes días válidos visibles en el mes actual para formar un rango'
@@ -36,6 +41,9 @@ test.describe('Formulario de reserva - condición de carrera al cambiar fechas',
     }) => {
         await page.goto('/');
         await aceptarCookiesSiAparece(page);
+
+        // Esperar a que TypeScript genere el formulario.
+        await expect(page.locator('#tipo_reserva')).toBeVisible();
 
         // --- 1. Flujo normal hasta botón visible ---
         await page.locator('#tipo_reserva').selectOption('RESERVA_FINGUER');
@@ -61,17 +69,17 @@ test.describe('Formulario de reserva - condición de carrera al cambiar fechas',
             }
         );
 
-        // --- 3. Cambiar SOLO las fechas (rango distinto), sin tocar tipo_reserva ---
+        // --- 3. Cambiar SOLO las fechas, sin tocar tipo_reserva ---
         await seleccionarRangoFechasValido(page, 2);
 
-        // --- 4. Esperar a que cotizar (rápido) responda con horas antiguas ---
-        await page.waitForTimeout(600); // > debounce 350ms de schedulePressupost
+        // --- 4. Esperar a que cotizar responda con horas antiguas ---
+        await page.waitForTimeout(600);
 
-        // --- 5. Esperar a que la respuesta lenta de horas-disponibles llegue y vacíe los selects ---
+        // --- 5. Esperar a que llegue la respuesta lenta ---
         await expect(horaEntradaSelect).toHaveValue('', { timeout: 3000 });
         await expect(horaSalidaSelect).toHaveValue('', { timeout: 3000 });
 
-        // --- 6. Con las horas vacías, el botón de pagar NO debería estar visible ---
+        // --- 6. El botón de pagar no debe estar visible ---
         await expect(page.locator('#pagar')).toBeHidden({ timeout: 1000 });
     });
 });

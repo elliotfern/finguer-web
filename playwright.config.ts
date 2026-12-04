@@ -1,3 +1,4 @@
+/// <reference types="node" />
 import { defineConfig, devices } from '@playwright/test';
 
 /**
@@ -25,7 +26,10 @@ export default defineConfig({
     reporter: 'html',
     /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
     use: {
-        baseURL: process.env.PLAYWRIGHT_BASE_URL || 'https://dev.finguer.com',
+        baseURL: process.env.CI
+            ? 'https://dev.finguer.com'
+            : 'https://finguer.local',
+        ignoreHTTPSErrors: !process.env.CI,
         trace: 'on-first-retry',
     },
 

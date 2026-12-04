@@ -1,16 +1,17 @@
 import { expect, test, type Page } from '@playwright/test';
 
-async function aceptarCookiesSiAparece(page: Page) {
-    const botonCookies = page.getByRole('button', { name: 'Aceptar cookies' });
+async function aceptarCookiesSiAparece(page: Page): Promise<void> {
+    const botonCookies = page.getByRole('button', {
+        name: 'Aceptar cookies',
+    });
+
     if (await botonCookies.isVisible().catch(() => false)) {
         await botonCookies.click();
     }
 }
 
-async function seleccionarRangoFechasValido(page: Page) {
-    await page
-        .getByRole('textbox', { name: 'Clique aquí para abrir el calendario' })
-        .click();
+async function seleccionarRangoFechasValido(page: Page): Promise<void> {
+    await page.locator('#fecha_reserva + input').click();
 
     const calendario = page.locator('.flatpickr-calendar.open');
     await expect(calendario).toBeVisible();
@@ -20,6 +21,7 @@ async function seleccionarRangoFechasValido(page: Page) {
     );
 
     const total = await diasValidos.count();
+
     if (total < 2) {
         throw new Error(
             'No hay suficientes días válidos visibles en el mes actual para formar un rango'
@@ -37,9 +39,13 @@ test.describe('Formulario de reserva - botón de pagar', () => {
         await page.goto('/');
         await aceptarCookiesSiAparece(page);
 
+        // Esperar a que TypeScript genere el formulario.
+        await expect(page.locator('#tipo_reserva')).toBeVisible();
+
         await expect(page.locator('#pagar')).toBeHidden();
 
         await page.locator('#tipo_reserva').selectOption('RESERVA_FINGUER');
+
         await seleccionarRangoFechasValido(page);
 
         const horaEntradaSelect = page.locator('#horaEntrada');
@@ -51,6 +57,8 @@ test.describe('Formulario de reserva - botón de pagar', () => {
         await horaEntradaSelect.selectOption({ index: 1 });
         await horaSalidaSelect.selectOption({ index: 1 });
 
-        await expect(page.locator('#pagar')).toBeVisible({ timeout: 5000 });
+        await expect(page.locator('#pagar')).toBeVisible({
+            timeout: 5000,
+        });
     });
 });
