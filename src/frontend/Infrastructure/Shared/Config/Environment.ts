@@ -30,7 +30,7 @@ export const API_URL_SYMFONY = requireEnvVar(
 export const WEB_BASE = requireEnvVar('APP_DOMAIN_WEB', window.APP_DOMAIN_WEB);
 
 export const redsysUrl = requireEnvVar(
-    'APP_REDSYS_URL',
+    'REDSYS_MERCHANT_URL',
     window.REDSYS_MERCHANT_URL
 );
 {
