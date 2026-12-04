@@ -1,5 +1,8 @@
-import { ENDPOINTS } from '../../../../config/endpoints';
-import { API_URL, WEB_BASE } from '../../../../config/environment';
+import {
+    API_URL,
+    WEB_BASE,
+} from '../../../../Infrastructure/Shared/Config/Environment';
+import { ENDPOINTS } from '../../../../Infrastructure/Shared/Http/Endpoints';
 import { isAdmin } from '../../auth/store';
 import { enviarConfirmacioReserva } from './enviarConfirmacioReserva';
 

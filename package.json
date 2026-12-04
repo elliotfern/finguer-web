@@ -10,13 +10,13 @@
     "scripts": {
         "dev": "npm run lint && NODE_ENV=development webpack --mode development",
         "build": "npm run lint && NODE_ENV=production webpack --mode production",
-        "test": "vendor/bin/phpunit --testdox --colors=always",
-        "lint": "eslint .",
-        "lint:fix": "eslint . --fix",
-        "prepare": "husky",
+        "test": "vitest run",
         "test:frontend": "vitest run",
         "test:frontend:watch": "vitest",
-        "test:frontend:types": "tsc --project tsconfig.test.json --noEmit"
+        "test:frontend:types": "tsc --project tsconfig.test.json --noEmit",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "prepare": "husky"
     },
     "dependencies": {
         "@popperjs/core": "^2.11.8",

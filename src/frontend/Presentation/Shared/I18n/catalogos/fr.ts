@@ -69,6 +69,56 @@ const fr = {
         navidad1: '1er janvier',
         cerrado: 'parking fermé.',
     },
+
+    pago: {
+        error: 'Erreur lors du traitement du paiement',
+        errorMessage:
+            'Les informations de réservation n’ont pas pu être récupérées.',
+        volver: 'Retour à l’accueil',
+        datosCorrectos: 'Informations saisies correctement',
+        redireccionPago: 'Redirection vers la plateforme de paiement virtuelle',
+        errorTitulo: 'Erreur !',
+        cliente: 'Informations du client',
+        nombre: 'Nom et prénom',
+        email: 'Adresse e-mail',
+        telefono: 'Téléphone',
+        vehiculo: 'Informations du véhicule',
+        matricula: 'Immatriculation',
+        vuelo: 'Numéro de vol',
+        acompanantes: 'Nombre de personnes',
+        avisoAcompanantes:
+            '*Si vous êtes plus de 8 personnes, veuillez prévenir le parking à l’avance.',
+        facturacion: 'Informations de facturation',
+        soloFactura:
+            'Remplissez ces informations uniquement si vous avez besoin d’une facture.',
+        empresa: 'Entreprise',
+        nif: 'Numéro fiscal',
+        direccion: 'Adresse',
+        ciudad: 'Ville',
+        codigoPostal: 'Code postal',
+        pais: 'Pays',
+        seleccionPais: 'Sélectionnez un pays',
+        detallesReserva: 'Détails de la réservation',
+        productos: 'Produits',
+        subtotal: 'Sous-total',
+        tipoReserva: 'Type de réservation :',
+        fechaEntrada: 'Date d’arrivée :',
+        fechaSalida: 'Date de départ :',
+        diasReserva: 'Durée :',
+        dias: 'jours',
+        sinIva: 'hors TVA',
+        seguroCancelacion: 'Assurance annulation',
+        limpieza: 'Nettoyage',
+        iva: 'TVA',
+        total: 'Total',
+        datosPersonales:
+            'J’ai lu et j’accepte les conditions de traitement des données personnelles.',
+        terminos: 'J’accepte les conditions générales',
+        aceptacionTerminos:
+            'Vous devez accepter les conditions générales pour continuer.',
+        pagoTarjeta: 'Payer par carte',
+        necesitasFactura: 'Avez-vous besoin d’une facture ?',
+    },
 } satisfies CatalogoTraducciones;
 
 export default fr;

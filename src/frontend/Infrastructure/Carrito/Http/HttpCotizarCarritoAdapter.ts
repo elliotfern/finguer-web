@@ -6,7 +6,7 @@ import {
     CotizarLineaDTO,
 } from '../../../Application/Carrito/DTO/CotizarCarritoDTO';
 
-import { ENDPOINTS } from '../../../config/endpoints';
+import { ENDPOINTS } from '../../Shared/Http/Endpoints';
 
 import { apiClient } from '../../Shared/Http/ApiClient';
 

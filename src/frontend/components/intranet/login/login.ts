@@ -1,4 +1,4 @@
-import { ENDPOINTS } from '../../../config/endpoints';
+import { ENDPOINTS } from '../../../Infrastructure/Shared/Http/Endpoints';
 
 export const login = () => {
     document.addEventListener('DOMContentLoaded', () => {

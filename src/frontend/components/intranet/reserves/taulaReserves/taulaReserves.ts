@@ -1,4 +1,7 @@
-import { API_URL, WEB_BASE } from '../../../../config/environment';
+import {
+    API_URL,
+    WEB_BASE,
+} from '../../../../Infrastructure/Shared/Config/Environment';
 import { ApiResponse } from '../../../../types/api';
 import { Reserva } from '../../../../types/interfaces';
 import { isApiOk } from '../../../../utils/api';

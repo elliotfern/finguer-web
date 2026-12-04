@@ -1,27 +1,20 @@
 {
     "compilerOptions": {
-        "target": "es2021",
-        "lib": ["DOM", "DOM.Iterable", "ES2021"],
-        "module": "esnext",
+        "target": "ESNext",
+        "lib": ["DOM", "DOM.Iterable", "ESNext"],
+        "module": "ESNext",
         "moduleResolution": "bundler",
         "strict": true,
         "esModuleInterop": true,
         "skipLibCheck": true,
         "allowJs": false,
         "outDir": "./public/dist",
-        "rootDir": "./src/",
+        "rootDir": "./src",
         "sourceMap": false,
         "types": ["node"],
         "forceConsistentCasingInFileNames": true
     },
-    "include": [
-        "src",
-        "src/types/**/*.d.ts",
-        "src/frontend",
-        "src/frontend/types",
-        "global.d.ts",
-        "**/*.ts"
-    ],
+    "include": ["src/**/*"],
     "exclude": [
         "node_modules",
         "tests",

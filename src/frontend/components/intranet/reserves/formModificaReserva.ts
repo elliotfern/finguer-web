@@ -1,5 +1,5 @@
-import { ENDPOINTS } from '../../../config/endpoints';
-import { API_URL } from '../../../config/environment';
+import { API_URL } from '../../../Infrastructure/Shared/Config/Environment';
+import { ENDPOINTS } from '../../../Infrastructure/Shared/Http/Endpoints';
 import { auxiliarSelect } from '../../../services/auxiliarSelect/auxiliarSelect';
 import { ApiOk, ApiResponse } from '../../../types/api';
 import { fetchDataGet } from '../../../utils/fetchDataGet';

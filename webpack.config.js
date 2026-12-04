@@ -1,26 +1,26 @@
-const path = require('path');
-const webpack = require('webpack');
+import dotenv from 'dotenv';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import webpack from 'webpack';
 
-const dotenv = require('dotenv');
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
-// SOLO local usa archivo
+// SOLO local usa archivo .env.local.
 const isCI = process.env.CI === 'true';
 
-let env = {};
+const env = isCI
+    ? process.env
+    : (dotenv.config({ path: '.env.local' }).parsed ?? {});
 
-if (!isCI) {
-    const result = dotenv.config({ path: '.env.local' });
-    env = result.parsed || {};
-} else {
-    env = process.env; // CI injecta variables
-}
+const envKeys = Object.fromEntries(
+    Object.entries(env).map(([key, value]) => [
+        `process.env.${key}`,
+        JSON.stringify(value ?? ''),
+    ])
+);
 
-const envKeys = Object.keys(env).reduce((acc, key) => {
-    acc[`process.env.${key}`] = JSON.stringify(env[key] || '');
-    return acc;
-}, {});
-
-module.exports = {
+export default {
     entry: './src/frontend/main.ts',
 
     output: {
@@ -46,7 +46,7 @@ module.exports = {
                             parser: {
                                 syntax: 'typescript',
                             },
-                            target: 'es2021',
+                            target: 'esnext',
                         },
                         module: {
                             type: 'es6',

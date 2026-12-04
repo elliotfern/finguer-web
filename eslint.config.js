@@ -8,11 +8,18 @@ export default tseslint.config(
     },
 
     {
+        files: ['webpack.config.js'],
+        languageOptions: {
+            globals: globals.node,
+        },
+    },
+
+    {
         files: ['**/*.{js,mjs}'],
+        ...pluginJs.configs.recommended,
         languageOptions: {
             globals: globals.browser,
         },
-        ...pluginJs.configs.recommended,
     },
 
     {

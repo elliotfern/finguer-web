@@ -1,5 +1,5 @@
 // reservesClient.ts
-import { API_URL } from '../../../config/environment';
+import { API_URL } from '../../../Infrastructure/Shared/Config/Environment';
 import { formatDateTime } from '../../../utils/dates';
 
 type Vp2Ok<T> = {

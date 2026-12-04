@@ -1,6 +1,7 @@
 // main.ts
 import { crearCotizarCarrito } from './Bootstrap/Carrito/CrearCotizarCarrito';
 import { crearTraductor } from './Bootstrap/I18n/CrearTraductor';
+import { crearPago } from './Bootstrap/Pago/CrearPago';
 import { homePage } from './Presentation/Homepage/Homepage';
 import { obtenerIdiomaActual } from './Presentation/Shared/I18n/ObtenerIdiomaActual';
 import { areaClientHistoricReserves } from './components/areaClient/areaClientHistoricReserves';
@@ -21,7 +22,6 @@ import { nomUsuari } from './components/intranet/header/nomUsuari';
 import { login } from './components/intranet/login/login';
 import { formReservaClient } from './components/intranet/reserves/formModificaReserva';
 import { reserves } from './components/intranet/reserves/reservesPendents';
-import { pagament } from './components/pagament/pagament';
 import { detectAndRedirect } from './utils/selectorIdioma';
 
 const supportedLanguages = ['es', 'fr', 'en', 'ca'] as const;
@@ -44,9 +44,11 @@ const isReservaPage =
 // Normalizamos para la web multidioma (usa mismo path normalizado)
 const isPagoPage =
     path === '/pago' ||
-    path === '/' ||
+    /^\/pago\/[^/]+$/.test(path) ||
     supportedLanguages.some(
-        (lang) => path === `/${lang}` || path.startsWith(`/${lang}/pago`)
+        (lang) =>
+            path === `/${lang}/pago` ||
+            new RegExp(`^/${lang}/pago/[^/]+$`).test(path)
     );
 
 function getUuidFromPath(prefix: string): string | undefined {
@@ -76,7 +78,7 @@ if (isReservaPage) {
 }
 
 if (isPagoPage) {
-    pagament();
+    crearPago();
 }
 
 // --------------------

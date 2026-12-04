@@ -1,4 +1,4 @@
-import { ENDPOINTS } from '../../../config/endpoints';
+import { ENDPOINTS } from '../../../Infrastructure/Shared/Http/Endpoints';
 import { ApiOk, ApiResponse } from '../../../types/api';
 import { fetchDataGet } from '../../../utils/fetchDataGet';
 import { renderFormInputs } from '../../../utils/renderFormInputs';

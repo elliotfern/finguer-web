@@ -1,7 +1,7 @@
 import flatpickr from 'flatpickr';
 import 'flatpickr/dist/flatpickr.css';
 import type { Options } from 'flatpickr/dist/types/options';
-import { ENDPOINTS } from '../../../../config/endpoints';
+import { ENDPOINTS } from '../../../../Infrastructure/Shared/Http/Endpoints';
 import type { Traductor } from '../../../Shared/I18n/Traductor';
 import { resetContadores } from '../Formulari/ResetContadores';
 import type { CotizarCarrito } from '../Pressupost/CotizarCarrito';

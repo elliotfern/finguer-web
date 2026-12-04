@@ -1,6 +1,6 @@
 // config/endpoints.ts
 
-import { API_URL, API_URL_SYMFONY } from './environment';
+import { API_URL, API_URL_SYMFONY } from '../Config/Environment';
 
 export const ENDPOINTS = {
     GET: {

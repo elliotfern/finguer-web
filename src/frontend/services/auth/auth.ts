@@ -1,4 +1,7 @@
-import { API_URL, WEB_BASE } from '../../config/environment';
+import {
+    API_URL,
+    WEB_BASE,
+} from '../../Infrastructure/Shared/Config/Environment';
 
 interface LoginResponse {
     status: string;

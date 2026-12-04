@@ -1,4 +1,4 @@
-import { API_URL } from '../../../config/environment';
+import { API_URL } from '../../../Infrastructure/Shared/Config/Environment';
 
 // logout.ts
 export const logout = async (event: Event) => {

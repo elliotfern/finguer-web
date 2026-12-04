@@ -1,4 +1,4 @@
-import { API_URL } from '../../../config/environment';
+import { API_URL } from '../../../Infrastructure/Shared/Config/Environment';
 import { ApiOk } from '../../../types/api';
 import { obrirFinestra, tancarFinestra } from './finestraEmergent/popUpReserva';
 import { carregarDadesTaulaReserves } from './taulaReserves/taulaReserves';

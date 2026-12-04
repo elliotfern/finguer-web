@@ -1,4 +1,4 @@
-import { ENDPOINTS } from '../../../../config/endpoints';
+import { ENDPOINTS } from '../../../../Infrastructure/Shared/Http/Endpoints';
 import type { Traductor } from '../../../Shared/I18n/Traductor';
 import { actualizarBotonPagar } from '../Formulari/ActualizarBotonPagar';
 import { avisEspecialTancamentParking } from './AvisEspecialTancamentParking';

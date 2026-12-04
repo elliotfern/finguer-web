@@ -1,4 +1,4 @@
-import { API_URL } from '../../../../config/environment';
+import { API_URL } from '../../../../Infrastructure/Shared/Config/Environment';
 
 type ApiResponse<T = unknown> = {
     status: 'success' | 'error' | 'partial';

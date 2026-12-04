@@ -1,4 +1,4 @@
-import { API_URL } from '../../../config/environment';
+import { API_URL } from '../../../Infrastructure/Shared/Config/Environment';
 import { ApiOk, ApiResponse } from '../../../types/api';
 import { fetchDataGet } from '../../../utils/fetchDataGet';
 import { renderFormInputs } from '../../../utils/renderFormInputs';
