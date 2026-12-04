@@ -343,3 +343,73 @@ input[type='text'] {
 .flatpickr-day.dia-cierre-especial.selected::after {
     background-color: #fff;
 }
+
+/* Asegura que las imágenes ocupen el 100% del ancho de su contenedor */
+
+.container-imatge img {
+    max-height: 350px;
+    width: 100%;
+    object-fit: contain;
+}
+
+/* En pantallas grandes, las imágenes ocuparán el 50% del contenedor */
+@media (min-width: 768px) {
+    .container-imatge {
+        width: 70% !important;
+        margin: 0 auto;
+    }
+}
+
+/* IMATGES */
+.img-responsive {
+    max-width: 100%;
+    height: auto;
+}
+
+/* IMATGES DE TARIFES */
+.container-imatge img {
+    max-height: 350px;
+    width: 100%;
+    object-fit: contain;
+}
+
+@media (min-width: 768px) {
+    .container-imatge {
+        width: 70% !important;
+        margin: 0 auto;
+    }
+}
+
+/* INDICADOR DE CÀRREGA DEL PRESSUPOST */
+.estado-cotizacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.estado-cotizacion[hidden] {
+    display: none;
+}
+
+.spinner-cotizacion {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border: 3px solid #dee2e6;
+    border-top-color: #0d6efd;
+    border-radius: 50%;
+    animation: girar-cotizacion 0.8s linear infinite;
+}
+
+@keyframes girar-cotizacion {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spinner-cotizacion {
+        animation: none;
+    }
+}

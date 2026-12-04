@@ -1,8 +1,8 @@
-const globals = require('globals');
-const pluginJs = require('@eslint/js');
-const tseslint = require('typescript-eslint');
+import pluginJs from '@eslint/js';
+import globals from 'globals';
+import tseslint from 'typescript-eslint';
 
-module.exports = tseslint.config(
+export default tseslint.config(
     {
         ignores: ['dist/**', 'node_modules/**', 'public/dist/**', 'vendor/**'],
     },
@@ -24,14 +24,8 @@ module.exports = tseslint.config(
 
     ...tseslint.configs.recommended,
 
-    // Este bloque va AL FINAL para que gane sobre lo anterior
     {
-        files: [
-            '**/*.cjs',
-            '**/*.config.js',
-            '**/*.config.cjs',
-            'eslint.config.js',
-        ],
+        files: ['**/*.cjs'],
         languageOptions: {
             globals: globals.node,
         },

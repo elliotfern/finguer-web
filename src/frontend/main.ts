@@ -1,9 +1,12 @@
 // main.ts
+import { crearCotizarCarrito } from './Bootstrap/Carrito/CrearCotizarCarrito';
+import { crearTraductor } from './Bootstrap/I18n/CrearTraductor';
+import { homePage } from './Presentation/Homepage/Homepage';
+import { obtenerIdiomaActual } from './Presentation/Shared/I18n/ObtenerIdiomaActual';
 import { areaClientHistoricReserves } from './components/areaClient/areaClientHistoricReserves';
 import { areaClientLogin } from './components/areaClient/areaClientLogin';
 import './components/cookies/cookies';
 import { finguerAnualContactForm } from './components/homepage/formulari';
-import { homePage } from './components/homepage/homepage';
 import { applyRoleToDom } from './components/intranet/auth/applyRole';
 import { setMe } from './components/intranet/auth/store';
 import { formClientAnual } from './components/intranet/clients-anuals/formClientAnual';
@@ -38,10 +41,13 @@ const isReservaPage =
         (lang) => path === `/${lang}` || path.startsWith(`/${lang}/reserva`)
     );
 
+// Normalizamos para la web multidioma (usa mismo path normalizado)
 const isPagoPage =
     path === '/pago' ||
-    supportedLanguages.some((lang) => path.startsWith(`/${lang}/pago`)) ||
-    /^\/pago\/[a-zA-Z0-9]+$/.test(path);
+    path === '/' ||
+    supportedLanguages.some(
+        (lang) => path === `/${lang}` || path.startsWith(`/${lang}/pago`)
+    );
 
 function getUuidFromPath(prefix: string): string | undefined {
     // prefix ejemplo: '/control/usuaris/modifica-client'
@@ -56,7 +62,15 @@ function getUuidFromPath(prefix: string): string | undefined {
 // Web Finguer.com
 // --------------------
 if (isReservaPage) {
-    homePage();
+    const carritoDependencies = crearCotizarCarrito();
+
+    const idioma = obtenerIdiomaActual();
+    const traductor = crearTraductor(idioma);
+
+    homePage({
+        ...carritoDependencies,
+        traductor,
+    });
 
     finguerAnualContactForm();
 }

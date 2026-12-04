@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "",
     "main": "/src/frontend/main.ts",
-    "type": "commonjs",
+    "type": "module",
     "keywords": [],
     "author": "",
     "license": "ISC",
@@ -13,7 +13,10 @@
         "test": "vendor/bin/phpunit --testdox --colors=always",
         "lint": "eslint .",
         "lint:fix": "eslint . --fix",
-        "prepare": "husky"
+        "prepare": "husky",
+        "test:frontend": "vitest run",
+        "test:frontend:watch": "vitest",
+        "test:frontend:types": "tsc --project tsconfig.test.json --noEmit"
     },
     "dependencies": {
         "@popperjs/core": "^2.11.8",
@@ -40,6 +43,7 @@
         "eslint": "^10.15.0",
         "globals": "^17.9.0",
         "husky": "^9.1.7",
+        "jsdom": "^31.0.1",
         "lint-staged": "^17.5.0",
         "prettier": "^3.9.10",
         "style-loader": "^4.0.0",
@@ -47,6 +51,7 @@
         "ts-node": "^10.9.2",
         "typescript": "npm:@typescript/typescript6@^6.0.2",
         "typescript-eslint": "^8.69.0",
+        "vitest": "^5.1.2",
         "webpack": "^5.112.0",
         "webpack-cli": "^7.2.1"
     },

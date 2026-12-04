@@ -54,6 +54,9 @@ $v = file_exists($bundlePath) ? filemtime($bundlePath) : time();
         $_ENV['APP_ENV'] ?? 'production',
     ); ?>;
     window.APP_API_BASE = <?php echo json_encode($_ENV['API_BASE'] ?? ''); ?>;
+     window.API_URL_SYMFONY = <?php echo json_encode(
+         $_ENV['API_URL_SYMFONY'] ?? '',
+     ); ?>;
     window.APP_DOMAIN_WEB = <?php echo json_encode(
         $_ENV['DOMAIN_WEB'] ?? '',
     ); ?>;
