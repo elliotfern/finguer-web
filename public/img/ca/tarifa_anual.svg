@@ -24,14 +24,14 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="1.4142136"
-     inkscape:cx="189.15106"
+     inkscape:cx="188.79751"
      inkscape:cy="218.84954"
-     inkscape:window-width="1865"
+     inkscape:window-width="1863"
      inkscape:window-height="1022"
-     inkscape:window-x="55"
+     inkscape:window-x="57"
      inkscape:window-y="34"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer2"
+     inkscape:current-layer="layer1"
      inkscape:lockguides="false"
      showgrid="true">
     <inkscape:grid
@@ -112,32 +112,27 @@
        transform="translate(-1.8515626,0.35501726)"><tspan
          x="5.8208332"
          y="23.823866"
-         id="tspan8"><tspan
+         id="tspan6"><tspan
            style="fill:#ffffff;stroke-width:0.265"
-           id="tspan2">Anual Finguer Class</tspan></tspan></text>
+           id="tspan5">Anual Finguer Class</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:55.5499;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:75.3813;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
        x="5.6616702"
        y="39.329903"
        id="text2"
        transform="translate(-1.6928387,-5.6079331)"><tspan
          x="5.6616702"
          y="39.329903"
-         id="tspan24"><tspan
-           style="stroke-width:0.265"
-           id="tspan12">Tu parking, tu libertad total.
-</tspan></tspan><tspan
+         id="tspan7">El teu pàrquing, la teva llibertat total.
+</tspan><tspan
          x="5.6616702"
          y="43.563233"
-         id="tspan26"><tspan
-           style="stroke-width:0.265"
-           id="tspan25">Atención personalizada. </tspan></tspan><tspan
+         id="tspan8">Atenció personalitzada. 
+</tspan><tspan
          x="5.6616702"
          y="47.796563"
-         id="tspan28"><tspan
-           style="stroke-width:0.265"
-           id="tspan27">Sin complicaciones.</tspan></tspan></text>
+         id="tspan9">Sense complicacions.</tspan></text>
     <path
        style="fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
        id="rect3"
@@ -159,7 +154,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.70417px;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#4d4d4d;fill-opacity:1;stroke-width:0.265"
          x="7.7779536"
          y="6.9556818"
-         id="tspan15">solicita</tspan></text>
+         id="tspan15">sol·licita</tspan></text>
     <g
        id="layer1-5"
        transform="translate(-0.89455145,-0.23166342)"
@@ -193,20 +188,20 @@
          inkscape:export-ydpi="96" />
       <text
          xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.7625px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ba801c;fill-opacity:1;stroke-width:0.264999"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ba801c;fill-opacity:1;stroke-width:0.264999"
          x="32.639351"
          y="69.297745"
          id="text1-7-0"><tspan
            sodipodi:role="line"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.7625px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
            x="32.639351"
            y="69.297745"
-           id="tspan9-6">Envía formulario</tspan><tspan
+           id="tspan16">Envia el </tspan><tspan
            sodipodi:role="line"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.7625px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
            x="32.639351"
-           y="74.060242"
-           id="tspan16">de contacto</tspan></text>
+           y="73.531075"
+           id="tspan4">formulari de contacte</tspan></text>
     </g>
     <text
        xml:space="preserve"
@@ -217,37 +212,31 @@
        transform="translate(-1.6928387,0.71311835)"><tspan
          x="5.6616702"
          y="49.384079"
-         id="tspan31"><tspan
+         id="tspan11"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan29">Un servicio anual pensado para ti: </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan30">hasta 10 </tspan></tspan><tspan
+           id="tspan10">Un servei anual pensat per a tu, amb fins a 10 </tspan></tspan><tspan
          x="5.6616702"
          y="53.683552"
-         id="tspan34"><tspan
+         id="tspan13"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan32">accesos incluidos. Con </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan33">atención </tspan></tspan><tspan
+           id="tspan12">accessos inclosos i una atenció completament </tspan></tspan><tspan
          x="5.6616702"
          y="57.983028"
-         id="tspan37"><tspan
+         id="tspan17"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan35">completamente </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan36">personalizada.
+           id="tspan14">personalitzada.
 </tspan></tspan><tspan
          x="5.6616702"
          y="62.282505"
-         id="tspan39"><tspan
+         id="tspan19"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan38">
+           id="tspan18">
 </tspan></tspan><tspan
          x="5.6616702"
          y="66.581982"
-         id="tspan41"><tspan
+         id="tspan21"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan40">Contratación solo bajo presupuesto.</tspan></tspan></text>
+           id="tspan20">Contractació només sota pressupost.</tspan></tspan></text>
   </g>
   <g
      inkscape:groupmode="layer"

@@ -26,9 +26,9 @@
      inkscape:zoom="1.4485269"
      inkscape:cx="128.75149"
      inkscape:cy="190.19322"
-     inkscape:window-width="1865"
+     inkscape:window-width="1863"
      inkscape:window-height="1022"
-     inkscape:window-x="55"
+     inkscape:window-x="57"
      inkscape:window-y="34"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1"
@@ -50,6 +50,12 @@
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <rect
+       x="35.898539"
+       y="214.01052"
+       width="84.913853"
+       height="16.568557"
+       id="rect2" />
     <inkscape:path-effect
        effect="fillet_chamfer"
        id="path-effect4-1"
@@ -94,9 +100,9 @@
        transform="translate(0,0.26458414)"><tspan
          x="3.6178672"
          y="23.914299"
-         id="tspan2"><tspan
+         id="tspan7"><tspan
            style="line-height:0.9;fill:#ffffff;stroke-width:0.265"
-           id="tspan1">Gold Finguer Class</tspan></tspan></text>
+           id="tspan6">Gold Finguer Class</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:65.4638;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
@@ -105,20 +111,14 @@
        id="text2-9"><tspan
          x="3.9398115"
          y="33.72197"
-         id="tspan11"><tspan
-           style="stroke-width:0.265"
-           id="tspan8">Llegas a la terminal. 
-</tspan></tspan><tspan
+         id="tspan8">You arrive at the terminal.
+</tspan><tspan
          x="3.9398115"
          y="37.955297"
-         id="tspan18"><tspan
-           style="stroke-width:0.265"
-           id="tspan17">Nos das las llaves y disfrutas </tspan></tspan><tspan
+         id="tspan9">Hand us your keys and enjoy </tspan><tspan
          x="3.9398115"
          y="42.188626"
-         id="tspan20"><tspan
-           style="stroke-width:0.265"
-           id="tspan19">del viaje.</tspan></tspan></text>
+         id="tspan10">your trip.</tspan></text>
     <path
        style="fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
        id="rect3-0"
@@ -140,7 +140,7 @@
          id="tspan4-2"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.70417px;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ba801c;fill-opacity:1;stroke-width:0.265"
          x="8.3073492"
-         y="7.0806646">desde</tspan></text>
+         y="7.0806646">from</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.46667px;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ba801c;fill-opacity:1;stroke-width:0.264999"
@@ -190,45 +190,42 @@
        x="5.6616702"
        y="49.384079"
        id="text12"
-       transform="translate(-1.7790128,0.7450285)"><tspan
+       transform="translate(-1.7790128,0.7450285)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.43958px;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:71.5256;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:0.264999"
+       x="5.6616702"
+       y="49.384079"
+       transform="translate(-1.7790128,0.7450285)"
+       id="text1"><tspan
          x="5.6616702"
          y="49.384079"
-         id="tspan23"><tspan
+         id="tspan12"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan21">Solo tienes que llegar con tu coche </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan22">a la </tspan></tspan><tspan
+           id="tspan11">Simply drive your car to your designated </tspan></tspan><tspan
          x="5.6616702"
          y="53.683552"
-         id="tspan26"><tspan
+         id="tspan14"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan24">terminal que te haya tocado. </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan25">Rogamos nos </tspan></tspan><tspan
+           id="tspan13">terminal. Please call us 20 minutes before your </tspan></tspan><tspan
          x="5.6616702"
          y="57.983028"
-         id="tspan29"><tspan
+         id="tspan16"><tspan
            style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan27">llames 20 min. antes </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan28">de llegar a la terminal </tspan></tspan><tspan
+           id="tspan15">arrival so we can arrange to collect your </tspan></tspan><tspan
          x="5.6616702"
          y="62.282505"
-         id="tspan32"><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan30">donde </tspan><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan31">recogeremos tu coche.
-</tspan></tspan><tspan
+         id="tspan18"><tspan
+   style="font-weight:normal;-inkscape-font-specification:arial"
+   id="tspan17">vehicle.</tspan>
+</tspan><tspan
          x="5.6616702"
          y="66.581982"
-         id="tspan34"><tspan
-           style="font-weight:normal;-inkscape-font-specification:arial"
-           id="tspan33"> 
-</tspan></tspan><tspan
+         id="tspan19">
+</tspan><tspan
          x="5.6616702"
          y="70.881458"
-         id="tspan35">Servicio disponible de 8.00h a 21.00h.</tspan></text>
+         id="tspan20">Service available from 8:00 AM to 9:00 PM.</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.71751px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ba801c;fill-opacity:1;stroke-width:0.264999"
@@ -237,14 +234,19 @@
        id="text1-7-0"
        transform="scale(1.0055778,0.99445312)"><tspan
          sodipodi:role="line"
-         id="tspan1-3"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.71751px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
          x="39.6931"
-         y="82.873405">Configura </tspan><tspan
+         y="82.873405"
+         id="tspan9-6">Configure </tspan><tspan
          sodipodi:role="line"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.71751px;line-height:1;font-family:arial;-inkscape-font-specification:'arial Bold';fill:#ffffff;stroke-width:0.265"
          x="39.6931"
          y="87.590912"
-         id="tspan9-6">tu reserva</tspan></text>
+         id="tspan5">your booking</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text2"
+       style="font-size:12px;line-height:1;font-family:arial;-inkscape-font-specification:arial;text-align:center;letter-spacing:0.97px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);display:inline;fill:#ba801c;stroke:#000000;stroke-width:1.00157" />
   </g>
 </svg>

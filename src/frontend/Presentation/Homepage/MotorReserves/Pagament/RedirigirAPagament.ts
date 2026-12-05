@@ -1,5 +1,8 @@
-export type ObtenerSesionCarrito = () => string | null;
+import { IDIOMA_PREDETERMINADO } from '../../../Shared/I18n/Idioma';
+import { obtenerIdiomaActual } from '../../../Shared/I18n/ObtenerIdiomaActual';
 import type { Traductor } from '../../../Shared/I18n/Traductor';
+
+export type ObtenerSesionCarrito = () => string | null;
 
 export const RedirigirAPagament = (
     obtenerSesionCarrito: ObtenerSesionCarrito,
@@ -20,5 +23,8 @@ export const RedirigirAPagament = (
         return;
     }
 
-    window.location.href = `/pago/${encodeURIComponent(session)}`;
+    const idioma = obtenerIdiomaActual();
+    const prefijoIdioma = idioma === IDIOMA_PREDETERMINADO ? '' : `/${idioma}`;
+
+    window.location.href = `${prefijoIdioma}/pago/${encodeURIComponent(session)}`;
 };

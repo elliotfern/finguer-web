@@ -181,6 +181,7 @@ function inicializarEventosFormulario(
     let usuarioUuidHex: string | null = null;
     let reservaCreada = false;
     let operacionEnCurso = false;
+    let pagoEnviado = false;
 
     botonPago.addEventListener('click', () => {
         void (async (): Promise<void> => {
@@ -229,6 +230,7 @@ function inicializarEventosFormulario(
                 }
 
                 enviarPagoRedsys(preparacionRedsys);
+                pagoEnviado = true;
             } catch (error: unknown) {
                 if (error instanceof AltaClienteValidationError) {
                     mostrarErroresAltaCliente(contenedor, error);
@@ -245,7 +247,7 @@ function inicializarEventosFormulario(
             } finally {
                 operacionEnCurso = false;
 
-                if (!reservaCreada) {
+                if (!pagoEnviado) {
                     botonPago.disabled = false;
                 }
             }

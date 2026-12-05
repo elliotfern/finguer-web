@@ -97,10 +97,14 @@ export class HttpAltaClienteAdapter implements AltaClientePort {
             );
         }
 
-        if (!responseData.success || responseData.data === null) {
+        if (!responseData.success) {
             throw new Error(
                 responseData.message || 'No se pudo crear el cliente'
             );
+        }
+
+        if (responseData.data === null) {
+            throw new Error('El servidor no ha devuelto los datos del cliente');
         }
 
         return {
