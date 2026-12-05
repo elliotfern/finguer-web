@@ -23,7 +23,7 @@ $reserva = $translations['reserva'] ?? []; ?>
     <div id="tarifas-reserva"></div>
 
     <!-- El formulario de reserva se genera desde TypeScript -->
-    <div id="reserva" class="container quadre_reserves"></div>
+    <div id="reserva" class="container quadre_reserves" style="margin-top:25px"></div>
 </div>
 
 
