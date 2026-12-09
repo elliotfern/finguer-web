@@ -32,13 +32,13 @@ export const ENDPOINTS = {
         },
         reserves: {
             updateEstado: `${API_URL}/reserva/post/actualizar-estado-vehiculo`,
-            CrearReserva: `${API_URL}/reserva/post/alta-reserva`,
+            CrearReserva: `${API_URL_SYMFONY}/reserva/post/alta-reserva`,
             cancelarReserva: `${API_URL}/reserva/post/cancelar-reserva`,
             crearReservaAnual: `${API_URL}/reserva/post/alta-reserva-anual`,
         },
         clients: {
-            creacioClient: `${API_URL}/usuaris/post?type=usuarios-create`,
-            altaClient: `${API_URL}/usuaris/alta-client?type=usuarios-create`,
+            creacioClient: `${API_URL_SYMFONY}/usuaris/post?type=usuarios-create`,
+            altaClient: `${API_URL_SYMFONY}/usuaris/alta-client?type=usuarios-create`,
         },
         carrito: {
             guardarCarrito: `${API_URL_SYMFONY}/carrito/post`,
