@@ -2,61 +2,86 @@
 
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-const mocks = vi.hoisted(() => ({
-    order: [] as string[],
-    renderizarTarifas: vi.fn(),
-    renderizarFormularioReserva: vi.fn(),
-    inicializarBotonPagar: vi.fn(),
-    dateRangePicker: vi.fn(),
-    registrarListenersPressupost: vi.fn(),
-    seleccionaHoraTipoReserva: vi.fn(),
-    redirigirAPagament: vi.fn(),
-}));
+const mocks = vi.hoisted(() => {
+    Object.defineProperties(window, {
+        APP_ENV: {
+            configurable: true,
+            value: 'local',
+        },
+        APP_API_BASE: {
+            configurable: true,
+            value: 'https://api.finguer.local/api',
+        },
+        API_URL_SYMFONY: {
+            configurable: true,
+            value: 'https://api.finguer.local/api',
+        },
+        APP_DOMAIN_WEB: {
+            configurable: true,
+            value: 'https://finguer.local',
+        },
+        REDSYS_MERCHANT_URL: {
+            configurable: true,
+            value: 'https://sis-t.redsys.es:25443/sis/realizarPago',
+        },
+    });
+
+    return {
+        order: [] as string[],
+        renderizarTarifas: vi.fn(),
+        renderizarFormularioReserva: vi.fn(),
+        inicializarBotonPagar: vi.fn(),
+        dateRangePicker: vi.fn(),
+        registrarListenersPressupost: vi.fn(),
+        seleccionaHoraTipoReserva: vi.fn(),
+        redirigirAPagament: vi.fn(),
+    };
+});
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/RenderizarTarifas',
+    '../../../../../../src/frontend/Presentation/Homepage/RenderizarTarifas',
     () => ({
         renderizarTarifas: mocks.renderizarTarifas,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/RenderizarFormularioReserva',
+    '../../../../../../src/frontend/Presentation/Homepage/RenderizarFormularioReserva',
     () => ({
         renderizarFormularioReserva: mocks.renderizarFormularioReserva,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/MotorReserves/Formulari/ActualizarBotonPagar',
+    '../../../../../../src/frontend/Presentation/Homepage/MotorReserves/Formulari/ActualizarBotonPagar',
     () => ({
         inicializarBotonPagar: mocks.inicializarBotonPagar,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/MotorReserves/Calendari/DateRangePicker',
+    '../../../../../../src/frontend/Presentation/Homepage/MotorReserves/Calendari/DateRangePicker',
     () => ({
         DateRangePicker: mocks.dateRangePicker,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/MotorReserves/Pressupost/RegistrarListenersPressupost',
+    '../../../../../../src/frontend/Presentation/Homepage/MotorReserves/Pressupost/RegistrarListenersPressupost',
     () => ({
         RegistrarListenersPressupost: mocks.registrarListenersPressupost,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/MotorReserves/Calendari/SeleccionaHoraTipoReserva',
+    '../../../../../../src/frontend/Presentation/Homepage/MotorReserves/Calendari/SeleccionaHoraTipoReserva',
     () => ({
         seleccionaHoraTipoReserva: mocks.seleccionaHoraTipoReserva,
     })
 );
 
 vi.mock(
-    '../../../../../src/frontend/Presentation/Homepage/MotorReserves/Pagament/RedirigirAPagament',
+    '../../../../../../src/frontend/Presentation/Homepage/MotorReserves/Pagament/RedirigirAPagament',
     () => ({
         RedirigirAPagament: mocks.redirigirAPagament,
     })
