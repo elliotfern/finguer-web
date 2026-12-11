@@ -147,7 +147,7 @@ jobs:
                   printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
                   chmod 600 ~/.ssh/id_ed25519
 
-                  ssh-keyscan -H 87.98.230.129 >> ~/.ssh/known_hosts
+                  ssh-keyscan -H 185.207.224.45 >> ~/.ssh/known_hosts
 
                   ssh-keygen -y -f ~/.ssh/id_ed25519 | ssh-keygen -lf -
 
@@ -163,7 +163,7 @@ jobs:
                   echo "Remote app dir:       $REMOTE_APP_DIR"
                   echo "Git branch:           $REMOTE_BRANCH"
 
-                  ssh epgylzqu@87.98.230.129 "bash -lc '
+                  ssh epgylzqu@185.207.224.45 "bash -lc '
                     set -euo pipefail
 
                     APP_DIR=\"$REMOTE_APP_DIR\"
@@ -197,11 +197,11 @@ jobs:
 
                   test -f public/dist/bundle.js || { echo "public/dist/bundle.js no existe"; exit 1; }
 
-                  ssh epgylzqu@87.98.230.129 "mkdir -p '$REMOTE_DIST_DIR'"
+                  ssh epgylzqu@185.207.224.45 "mkdir -p '$REMOTE_DIST_DIR'"
 
-                  scp public/dist/bundle.js epgylzqu@87.98.230.129:"$REMOTE_DIST_DIR/bundle.js.tmp"
+                  scp public/dist/bundle.js epgylzqu@185.207.224.45:"$REMOTE_DIST_DIR/bundle.js.tmp"
 
-                  ssh epgylzqu@87.98.230.129 "\
+                  ssh epgylzqu@185.207.224.45 "\
                     mv -f '$REMOTE_DIST_DIR/bundle.js.tmp' '$REMOTE_DIST_DIR/bundle.js' && \
                     chmod 644 '$REMOTE_DIST_DIR/bundle.js' \
                   "
